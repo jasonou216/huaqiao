@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Pinyin keyboard</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pinyin">
+<style>
+html,body{height:100%;margin:0}
+body{overflow:hidden;background:#dfe1e5;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;touch-action:manipulation}
+input,textarea{-webkit-user-select:text;user-select:text}
+#root{display:flex;flex:1;height:100%;height:100dvh}
+#wait{margin:auto;font:16px system-ui;color:#555}
+@media(prefers-color-scheme:dark){body{background:#000}#wait{color:#aaa}}
+</style>
+</head>
+<body>
+<div id="root"><p id="wait">Loading the keyboard…</p></div>
+<script src="app.js"></script>
+</body>
+</html>

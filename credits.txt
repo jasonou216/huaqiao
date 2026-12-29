@@ -1,0 +1,43 @@
+﻿Where the word lists come from
+
+The dictionary was changed: meanings are shortened, rare words removed and some words added. The other sources were only used to count words. The word lists in this app are shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+CC-CEDICT (https://cc-cedict.org), through the cedict-json package
+  Used for: Words, pinyin, meanings
+  Licence: CC BY-SA 4.0
+
+Tatoeba (https://tatoeba.org/en/downloads) Mandarin sentences
+  Used for: Which words go together
+  Licence: CC BY 2.0 FR
+
+LCCC (https://github.com/thu-coai/CDial-GPT), first 80 MB of lccc_base_train.jsonl.gz
+  Used for: How people text (from Weibo)
+  Licence: MIT
+
+Chinese Wikipedia (https://huggingface.co/datasets/wikimedia/wikipedia), one part of 20231101.zh, first 700 characters of each article
+  Used for: Science, news and facts
+  Licence: CC BY-SA 3.0 and GFDL
+
+FrequencyWords (https://github.com/hermitdave/FrequencyWords) 2018 lists, zh_cn_50k and en_50k
+  Used for: Spoken words, and English words
+  Licence: CC BY-SA 4.0
+
+THUOCL (https://github.com/thunlp/THUOCL) IT, food, medical and car lists
+  Used for: Topic words and phrases
+  Licence: MIT
+
+Complete HSK Vocabulary (https://github.com/drkameleon/complete-hsk-vocabulary) complete.min.json
+  Used for: Course vocabulary that chats miss
+  Licence: MIT
+
+Wanxiang 万象 (https://github.com/amzxyz/rime-wanxiang/blob/95cb5af0583c52dc7df2569395561b519c0c4020/dicts/jichu.dict.yaml), commit 95cb5af
+  Used for: Everyday phrases, to learn which words go together
+  Licence: CC BY 4.0
+
+Wiktionary (https://en.wiktionary.org/wiki/Category:Chinese_internet_slang) internet slang
+  Used for: 88 hand-picked words in `slang.txt`, with our own short meanings
+  Licence: CC BY-SA 4.0
+
+jieba (https://github.com/fxsjy/jieba)
+  Used for: Words in the news
+  Licence: MIT
