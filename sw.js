@@ -1,4 +1,4 @@
-const NAME = 'pinyin-e20e12ac51bb';
+const NAME = 'pinyin-663eaf2f8506';
 const FILES = ["./","app.js","app.webmanifest","credits.txt","icon-180.png","icon-192.png","icon-512.png","Ionicons.ttf"];
 // The page itself saves these, in src/tester/scanner.ts. They're big, so typing doesn't wait for them.
 const SCANNER = 'scanner-45d8cebf';
