@@ -1,5 +1,5 @@
 {
-  "build": 7,
+  "build": 18,
   "url": "https://github.com/jasonou216/mandarin-texting-app/releases/latest",
-  "notes": "Fixes the keyboard layout (keys no longer overlap the pinyin box), adds update alerts and one-tap share feedback, and corrects the name to 话桥 Huà Qiáo."
+  "notes": "The keys no longer cover the suggestions. Dark mode and photo scan are fixed, and everyday words show clearer meanings."
 }
