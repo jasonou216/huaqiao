@@ -38,6 +38,10 @@ Wiktionary (https://en.wiktionary.org/wiki/Category:Chinese_internet_slang) inte
   Used for: 88 hand-picked words in `slang.txt`, with our own short meanings
   Licence: CC BY-SA 4.0
 
+Unicode emoji (https://unicode.org/emoji/) up to version 15, through emojibase-data (https://github.com/milesj/emojibase) 15.3.2
+  Used for: `emoji.json`: which emoji there are, in which group and order. The first row was picked by us
+  Licence: Unicode licence, and MIT
+
 jieba (https://github.com/fxsjy/jieba)
   Used for: Words in the news
   Licence: MIT
