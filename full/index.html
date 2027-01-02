@@ -29,7 +29,7 @@ input,textarea{-webkit-user-select:text;user-select:text}
   var base = '/huaqiao/full/';
   function sent() { return location.hash.indexOf('#read=') === 0; }
   if (sent()) window.sentText = location.hash;
-  if (sent() || ['', 'words', 'phrases'].indexOf(location.pathname.slice(base.length)) < 0) history.replaceState(null, '', base);
+  if (sent() || ['', 'words', 'lessons'].indexOf(location.pathname.slice(base.length)) < 0) history.replaceState(null, '', base);
   // Text sent while it's already open starts it again, from whatever page it was on.
   addEventListener('popstate', function (e) { if (sent()) { e.stopImmediatePropagation(); location.reload(); } });
 })();
